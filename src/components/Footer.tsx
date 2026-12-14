@@ -24,7 +24,7 @@ export function Footer() {
 
   return (
     <footer className="relative border-t border-white/[0.07] bg-charcoal">
-      <div className="mx-auto max-w-7xl px-5 pt-20 pb-10 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-7xl px-5 pt-20 pb-32 sm:px-8 lg:px-10 lg:pb-10">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
           {/* Brand */}
           <div className="lg:col-span-4">

@@ -210,10 +210,12 @@ export function Contact() {
                   {site.hours.map((row) => (
                     <div
                       key={row.days}
-                      className="flex items-center justify-between gap-6 py-4"
+                      className="flex items-center justify-between gap-4 py-4"
                     >
                       <dt className="text-sm font-medium text-white/80">{row.days}</dt>
-                      <dd className="text-sm tracking-wide text-mist">{row.time}</dd>
+                      <dd className="text-right text-sm tracking-wide text-mist">
+                        {row.time}
+                      </dd>
                     </div>
                   ))}
                 </dl>

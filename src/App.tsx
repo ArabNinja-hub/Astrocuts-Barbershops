@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
+import { MobileCTABar } from "./components/MobileCTABar";
 import { Hero } from "./components/sections/Hero";
 import { Marquee } from "./components/sections/Marquee";
 import { About } from "./components/sections/About";
@@ -65,6 +66,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <MobileCTABar />
     </>
   );
 }

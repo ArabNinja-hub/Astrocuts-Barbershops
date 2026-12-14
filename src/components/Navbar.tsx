@@ -87,7 +87,7 @@ export function Navbar() {
           <Button
             href="#book"
             variant="gold"
-            className="hidden sm:inline-flex"
+            className="!px-4 !py-2.5 !text-[10px] sm:!px-6 sm:!py-3.5 sm:!text-[11px] md:!text-xs"
             onClick={() => setMenuOpen(false)}
           >
             Book Now
