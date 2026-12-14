@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Button } from "../ui/Button";
 import { SmartImage } from "../ui/SmartImage";
 import { ArrowRightIcon, SparkleIcon } from "../ui/Icons";
-import { site } from "../../config/site";
+import { assetUrl, site } from "../../config/site";
 
 const heroTags = ["Skin Fades", "Beard Sculpting", "Classic Cuts", "Hot Towel Shaves"];
 
@@ -23,7 +23,7 @@ export function Hero() {
       {/* Background */}
       <div className="absolute inset-0">
         <SmartImage
-          src="/images/hero.jpg"
+          src={assetUrl("images/hero.jpg")}
           alt="Moody interior of a premium barbershop with warm gold lighting and a leather barber chair"
           className="kenburns h-full w-full object-cover object-[70%_center]"
           fetchPriority="high"

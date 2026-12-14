@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { gallery, type GalleryItem } from "../../config/site";
+import { gallery, assetUrl, type GalleryItem } from "../../config/site";
 import { Reveal } from "../ui/Reveal";
 import { SmartImage } from "../ui/SmartImage";
 import { SectionHeading } from "../ui/SectionHeading";
@@ -14,7 +14,7 @@ function GalleryCard({ item, index }: { item: GalleryItem; index: number }) {
       <figure className="group relative overflow-hidden bg-graphite">
         <div className={`overflow-hidden ${item.ratio}`}>
           <SmartImage
-            src={item.src}
+            src={assetUrl(item.src)}
             alt={item.alt}
             className="h-full w-full object-cover transition-transform duration-[900ms] ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.07]"
             loading="lazy"

@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from "react";
-import { buildWhatsAppLink, services, site } from "../../config/site";
+import { buildWhatsAppLink, services, site, assetUrl } from "../../config/site";
 import { ActionButton, Button } from "../ui/Button";
 import { Reveal } from "../ui/Reveal";
 import { SmartImage } from "../ui/SmartImage";
@@ -382,7 +382,7 @@ export function Booking({
               {/* Image */}
               <div className="relative overflow-hidden rounded-3xl">
                 <SmartImage
-                  src="/images/location.jpg"
+                  src={assetUrl("images/location.jpg")}
                   alt="Warm glowing storefront of a premium barbershop at dusk"
                   className="h-56 w-full object-cover lg:h-64"
                   loading="lazy"

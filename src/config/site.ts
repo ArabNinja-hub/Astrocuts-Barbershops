@@ -146,7 +146,7 @@ export const services: Service[] = [
 export const gallery: GalleryItem[] = [
   {
     id: 1,
-    src: "/images/gallery-01.jpg",
+    src: "images/gallery-01.jpg",
     alt: "Client with a sharp skin fade and groomed beard",
     title: "Precision Skin Fade",
     category: "Fades",
@@ -154,7 +154,7 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: 2,
-    src: "/images/gallery-02.jpg",
+    src: "images/gallery-02.jpg",
     alt: "Client with a classic side-part haircut in a tailored suit",
     title: "Classic Side Part",
     category: "Classic",
@@ -162,7 +162,7 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: 3,
-    src: "/images/gallery-03.jpg",
+    src: "images/gallery-03.jpg",
     alt: "Barber sculpting a full beard with a straight razor",
     title: "Beard Sculpting",
     category: "Beard",
@@ -170,7 +170,7 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: 4,
-    src: "/images/gallery-04.jpg",
+    src: "images/gallery-04.jpg",
     alt: "Client with a textured crop haircut with matte finish",
     title: "Textured Crop",
     category: "Styling",
@@ -178,7 +178,7 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: 5,
-    src: "/images/gallery-05.jpg",
+    src: "images/gallery-05.jpg",
     alt: "Client with a voluminous modern pompadour hairstyle",
     title: "Modern Pompadour",
     category: "Styling",
@@ -186,7 +186,7 @@ export const gallery: GalleryItem[] = [
   },
   {
     id: 6,
-    src: "/images/gallery-06.jpg",
+    src: "images/gallery-06.jpg",
     alt: "Client receiving a hot towel shave in the barber chair",
     title: "Hot Towel Shave",
     category: "Beard",
@@ -201,6 +201,14 @@ export const navLinks = [
   { id: "gallery", label: "Gallery" },
   { id: "contact", label: "Contact" },
 ] as const;
+
+/**
+ * Prefixes a public-directory path with Vite's base URL, so images resolve
+ * both in local dev ("/") and on GitHub Pages ("/<repo>/").
+ */
+export function assetUrl(path: string): string {
+  return `${import.meta.env.BASE_URL}${path}`;
+}
 
 /** Builds a wa.me deep link with a pre-filled appointment enquiry message. */
 export function buildWhatsAppLink(message: string): string {
