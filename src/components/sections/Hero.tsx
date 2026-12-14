@@ -43,7 +43,7 @@ export function Hero() {
             </p>
           </div>
 
-          <h1 className="mt-7 font-display text-[clamp(2.6rem,8.5vw,7rem)] leading-[0.94] font-extrabold uppercase">
+          <h1 className="mt-7 font-display text-[clamp(2.35rem,8.5vw,7rem)] leading-[0.94] font-extrabold uppercase">
             <span
               className={`reveal ${show} block text-white`}
               style={{ transitionDelay: "120ms" }}

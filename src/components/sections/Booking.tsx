@@ -17,8 +17,9 @@ import {
 
 type FormErrors = Partial<Record<"name" | "phone" | "service" | "date" | "time", string>>;
 
+/* 16px font size prevents iOS Safari from zooming into focused inputs */
 const inputClasses =
-  "w-full rounded-xl border border-white/[0.1] bg-graphite px-4 py-3.5 text-[15px] text-white placeholder:text-white/30 transition-all duration-300 focus:border-gold/60 focus:bg-graphite focus:shadow-[0_0_0_4px_rgba(201,164,92,0.12)] focus:outline-none";
+  "w-full rounded-xl border border-white/[0.1] bg-graphite px-4 py-3.5 text-base text-white placeholder:text-white/30 transition-all duration-300 focus:border-gold/60 focus:bg-graphite focus:shadow-[0_0_0_4px_rgba(201,164,92,0.12)] focus:outline-none";
 
 const labelClasses =
   "mb-2.5 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/60";

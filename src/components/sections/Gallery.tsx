@@ -22,23 +22,23 @@ function GalleryCard({ item, index }: { item: GalleryItem; index: number }) {
           />
         </div>
 
-        {/* Hover overlay */}
+        {/* Caption gradient — always visible on touch/small screens, hover-reveal on desktop */}
         <div
-          className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/25 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+          className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/25 to-transparent opacity-100 transition-opacity duration-500 lg:opacity-0 lg:group-hover:opacity-100"
           aria-hidden
         />
-        <figcaption className="absolute inset-x-0 bottom-0 translate-y-4 p-6 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.26em] text-gold">
+        <figcaption className="absolute inset-x-0 bottom-0 p-4 opacity-100 transition-all duration-500 sm:p-6 lg:translate-y-4 lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:opacity-100">
+          <p className="text-[9px] font-semibold uppercase tracking-[0.26em] text-gold sm:text-[10px]">
             {item.category}
           </p>
-          <h3 className="mt-2 font-display text-xl font-bold uppercase tracking-[0.06em] text-white">
+          <h3 className="mt-1.5 font-display text-base font-bold uppercase tracking-[0.06em] text-white sm:mt-2 sm:text-xl">
             {item.title}
           </h3>
         </figcaption>
 
         {/* Corner accent */}
         <div
-          className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-ink/40 text-white opacity-0 backdrop-blur-sm transition-all duration-500 group-hover:opacity-100"
+          className="absolute top-4 right-4 hidden h-9 w-9 items-center justify-center rounded-full border border-white/20 bg-ink/40 text-white opacity-0 backdrop-blur-sm transition-all duration-500 group-hover:opacity-100 lg:flex"
           aria-hidden
         >
           <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round">
@@ -99,8 +99,8 @@ export function Gallery() {
           </Reveal>
         </div>
 
-        {/* Grid */}
-        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
+        {/* Grid — two compact columns on phones, three on desktop */}
+        <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 lg:gap-6">
           {filtered.map((item, index) => (
             <GalleryCard key={item.id} item={item} index={index} />
           ))}
