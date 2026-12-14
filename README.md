@@ -32,6 +32,19 @@ npm run preview    # preview the production build
 npm run typecheck  # TypeScript only
 ```
 
+## Deployment (GitHub Pages)
+
+The site deploys automatically to **GitHub Pages** on every push to `main` via the
+workflow in `.github/workflows/deploy-pages.yml`:
+
+1. `npm ci` + `npm run build` with `BASE_PATH=/Astrocuts-Barbershops/`
+2. The built `dist/` folder is published with `actions/deploy-pages`
+3. Live URL: **https://arabninja-hub.github.io/Astrocuts-Barbershops/**
+
+Image paths go through `assetUrl()` (`src/config/site.ts`), which prefixes
+Vite's `BASE_URL` — so assets work both in local dev (`/`) and on GitHub Pages
+(`/<repo>/`). If you rename the repository, update `BASE_PATH` in the workflow.
+
 ## Project structure
 
 ```

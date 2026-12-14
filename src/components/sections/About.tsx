@@ -2,6 +2,7 @@ import { Reveal } from "../ui/Reveal";
 import { SmartImage } from "../ui/SmartImage";
 import { PlaceholderChip } from "../ui/PlaceholderChip";
 import { ClockIcon, SparkleIcon, StarIcon } from "../ui/Icons";
+import { assetUrl } from "../../config/site";
 
 const pillars = [
   {
@@ -37,7 +38,7 @@ export function About() {
               />
               <div className="relative overflow-hidden bg-charcoal">
                 <SmartImage
-                  src="/images/about-main.jpg"
+                  src={assetUrl("images/about-main.jpg")}
                   alt="Barber performing a precise fade haircut with clippers"
                   className="h-[480px] w-full object-cover object-center sm:h-[580px] lg:h-[640px]"
                   loading="lazy"
@@ -49,7 +50,7 @@ export function About() {
               {/* Detail image overlap */}
               <div className="absolute -bottom-10 right-4 hidden w-52 border-4 border-ink bg-charcoal shadow-2xl sm:block lg:-right-6 lg:w-60">
                 <SmartImage
-                  src="/images/about-detail.jpg"
+                  src={assetUrl("images/about-detail.jpg")}
                   alt="Professional barber tools laid out on dark slate"
                   className="h-40 w-full object-cover lg:h-44"
                   loading="lazy"
